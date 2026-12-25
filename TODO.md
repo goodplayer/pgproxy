@@ -20,6 +20,7 @@
 * [ ] CREATE TABLE - tinytext/mediumtext/longtext
 * [ ] Conversion note: double-quoted identifiers including column names are case-sensitive. not double-quoted are folded
   to lowercase. This may affect 'create table' and queries(select/etc.)
+* [ ] 按照要支持的目标系统进行特殊mysql适配 (adapt to the specific MySQL flavor/behavior of each target system being supported) - SQL Plugin
 
 Top priority:
 
