@@ -17,3 +17,7 @@
 /.idea
 /.mytodo.md
 
+
+# Local agent runtime directories (Multica / pi), not part of the repo
+/.multica/
+/.pi/
