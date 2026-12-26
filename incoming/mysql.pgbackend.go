@@ -2,8 +2,9 @@ package incoming
 
 import (
 	"context"
+
 	"github.com/go-mysql-org/go-mysql/mysql"
-	"github.com/jackc/pgx/v4/pgxpool"
+	"github.com/jackc/pgx/v5/pgxpool"
 )
 
 type PgBackend struct {
@@ -63,7 +64,7 @@ func NewPgBackend(connString string) (*PgBackend, error) {
 	if err != nil {
 		return nil, err
 	}
-	pool, err := pgxpool.ConnectConfig(context.Background(), config)
+	pool, err := pgxpool.NewWithConfig(context.Background(), config)
 	if err != nil {
 		return nil, err
 	}
