@@ -12,7 +12,7 @@ import (
 
 	"github.com/goodplayer/pgproxy/api"
 
-	"github.com/jackc/pgx/v4/pgxpool"
+	"github.com/jackc/pgx/v5/pgxpool"
 )
 
 var (
@@ -46,7 +46,7 @@ func main() {
 		panic(err)
 	}
 
-	pool, err := pgxpool.ConnectConfig(context.Background(), cfg)
+	pool, err := pgxpool.NewWithConfig(context.Background(), cfg)
 	if err != nil {
 		panic(err)
 	}
